@@ -1,3 +1,12 @@
+`Contents`
+* [What are Activities in Android](https://github.com/devrath/AndroidQuestionsAlchemy/wiki/Activities,-Tasks,--Stacks-and-using-launch-modes-in-Android#what-are-activities-in-android)
+* [What is a Stack](https://github.com/devrath/AndroidQuestionsAlchemy/wiki/Activities,-Tasks,--Stacks-and-using-launch-modes-in-Android#what-is-a-stack)
+* [What is a Task](https://github.com/devrath/AndroidQuestionsAlchemy/wiki/Activities,-Tasks,--Stacks-and-using-launch-modes-in-Android#what-is-a-task)
+* [Some Questions on Mind](https://github.com/devrath/AndroidQuestionsAlchemy/wiki/Activities,-Tasks,--Stacks-and-using-launch-modes-in-Android#some-questions-on-mind)
+* [Launch Modes](https://github.com/devrath/AndroidQuestionsAlchemy/wiki/Activities,-Tasks,--Stacks-and-using-launch-modes-in-Android#launch-modes)
+* [Single Task with Affinity](https://github.com/devrath/AndroidQuestionsAlchemy/wiki/Activities,-Tasks,--Stacks-and-using-launch-modes-in-Android#single-task-with-affinity)
+
+
 # `What are Activities in Android`
 * An activity is one of the components in Android that is equivalent to a screen that the user views
 * We also call it a presentation layer.
