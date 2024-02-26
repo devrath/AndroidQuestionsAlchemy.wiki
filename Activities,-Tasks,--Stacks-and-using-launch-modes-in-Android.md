@@ -33,13 +33,16 @@
 ## `Launch Mode - SINGLETOP`
 * Here when we use this type of launch mode, It ensures that no 2 instances of the same activity exist immediately one on top of another.
 * So there can be 2 instances in the same `task/stack` but only that they just should not be on top of another.
-* If there comes a scenario, Where it occurs that they have to be on top of one another, Then instead of being on top `onNewIntent` is being triggered on the below activity so ensuring only one activity is on the top.
+* If there comes a scenario, Where it occurs that they have to be on top of one another, Then instead of being on top `onNewIntent()` is being triggered on the below activity so ensuring only one activity is on the top.
 * Consider the scenario
   * `A` -> `B` -> `C` -> `D`
   * `D` is the top of the activity in the stack which has `SingleTop` as launch mode.
-  * Now `D` is launched again the resultant order will be `A` -> `B` -> `C` -> `D` again with `onNewIntent` triggered on the `D` activity.
+  * Now `D` is launched again the resultant order will be `A` -> `B` -> `C` -> `D` again with `onNewIntent()` triggered on the `D` activity.
 
 ## `Launch Mode - SINGLETASK`
+* Here say the order of the activities is `A` -> `B` -> `C` -> `D` on the stack.
+* Now if I launch `B` again, Then the `C` -> `D` are removed from the stack, and `onNewIntent()` is triggered on the `B` activity.
+* So `SingleTop` is like a `SingleTask` with extra privileges.
 
 
 
