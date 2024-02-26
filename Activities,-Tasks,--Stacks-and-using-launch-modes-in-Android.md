@@ -31,4 +31,10 @@
 * There can be the possibility of `multiple instances` of `activity` being in the `task/stack`. This is because each time a new `activity` is added a new `instance` of the activity is created.  
 
 ## `Launch Mode - SINGLETOP`
+* Here when we use this type of launch mode, It ensures that no 2 instances of same activity exists immediately one on top of another.
+* So there can be 2 instances in the same `task/stack` but only that they just should not be on top of another.
+* If there comes a scenario, Where it occurs that they have to be on top of another, Then instead of being on top `onNewIntent` is being triggered on the below activity so ensuring only one activity is on the top.
+
+
+
 
