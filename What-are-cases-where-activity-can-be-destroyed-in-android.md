@@ -1,4 +1,4 @@
-In Android development, there are cases where the system may destroy and recreate activities without any explicit configuration changes by the user or developer. This process is known as activity lifecycle management. Here are some scenarios where this can happen:
+In Android development, there are cases where the system may destroy and recreate activities. This process is known as activity lifecycle management. Here are some scenarios where this can happen:
 
 1. **Configuration Changes:**
    - Screen rotation: When the device is rotated, the screen configuration changes, causing the activity to be destroyed and recreated unless you handle the configuration changes manually using methods like `onSaveInstanceState()` and `onRestoreInstanceState()`.
