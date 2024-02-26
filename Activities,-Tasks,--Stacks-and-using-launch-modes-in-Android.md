@@ -59,4 +59,19 @@
 * Notice the `Single Instance` ensures that only one instance of `B` exists on a task.
 
 
+# `Single Task with Affinity`
+* Let us assume there are 4 activities `A`, `B`, `C`, and `D` out of which `B` will be the single-instance & with a task affinity.
+* `A` is launched --> It is launched in a `task1`.
+* `B` is launched --> It is launched in a `task2`.
+  * Now both tasks have single activities respectively.
+  * But now `task2` is in the foreground.
+* Now If I launch `C` --> It is added on top of `B`.
+* Now again press home and forcefully get `task1` to the foreground. In the next launch `D` will be added on top of `A`
+* Now I am in `task1` and say I launch `B` --> This will result in removing of `C`and `B` is on top and this task will be bought to foreground because its `singletask`
+
+
+
+
+
+
 
