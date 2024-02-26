@@ -45,5 +45,5 @@
 * So `SingleTop` is like a `SingleTask` with extra privileges.
 
 ## `Launch Mode - SINGLEINSTANCE`
-
-
+* If an activity is launched as `single instance`, It will be the only activity in that task.
+* Any activity opened by this will open in a separate task.
