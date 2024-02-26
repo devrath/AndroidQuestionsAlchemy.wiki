@@ -30,3 +30,5 @@
 * Here, When we use this type of launch mode, a new `instance` of activity is created and stacked on top of another activity, if another activity already exists.
 * There can be the possibility of `multiple instances` of `activity` being in the `task/stack`. This is because each time a new `activity` is added a new `instance` of the activity is created.  
 
+## `Launch Mode - SINGLETOP`
+
