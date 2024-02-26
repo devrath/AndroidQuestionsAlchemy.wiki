@@ -23,7 +23,7 @@
   * [_Standard_](https://github.com/devrath/AndroidQuestionsAlchemy/wiki/Activities,-Tasks-&-Stacks-%E2%80%90-Introduction#launch-mode---standard)
   * [_SingleTop_](https://github.com/devrath/AndroidQuestionsAlchemy/wiki/Activities,-Tasks-&-Stacks-%E2%80%90-Introduction#launch-mode---singletop)
   * [_SingleTask_](https://github.com/devrath/AndroidQuestionsAlchemy/wiki/Activities,-Tasks,--Stacks-and-using-launch-modes-in-Android#launch-mode---singletask)
-  * SingleInstance
+  * [_SingleInstance_](https://github.com/devrath/AndroidQuestionsAlchemy/wiki/Activities,-Tasks,--Stacks-and-using-launch-modes-in-Android#launch-mode---singleinstance)
 
 
 ## `Launch Mode - STANDARD`
