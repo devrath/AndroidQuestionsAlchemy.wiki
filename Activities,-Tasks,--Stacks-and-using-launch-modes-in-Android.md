@@ -22,7 +22,7 @@
 * We can manipulate the way the activities are organized in the stack using the launch modes.
   * [_Standard_](https://github.com/devrath/AndroidQuestionsAlchemy/wiki/Activities,-Tasks-&-Stacks-%E2%80%90-Introduction#launch-mode---standard)
   * [_SingleTop_](https://github.com/devrath/AndroidQuestionsAlchemy/wiki/Activities,-Tasks-&-Stacks-%E2%80%90-Introduction#launch-mode---singletop)
-  * SingleTask
+  * [_SingleTask_](https://github.com/devrath/AndroidQuestionsAlchemy/wiki/Activities,-Tasks,--Stacks-and-using-launch-modes-in-Android#launch-mode---singletask)
   * SingleInstance
 
 
