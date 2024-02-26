@@ -44,6 +44,6 @@
 * Now if I launch `B` again, Then the `C` -> `D` are removed from the stack, and `onNewIntent()` is triggered on the `B` activity.
 * So `SingleTop` is like a `SingleTask` with extra privileges.
 
-
+## `Launch Mode - SINGLEINSTANCE`
 
 
