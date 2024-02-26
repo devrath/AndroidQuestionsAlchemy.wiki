@@ -20,11 +20,13 @@
 
 # `Launch Modes`
 * We can manipulate the way the activities are organized in the stack using the launch modes.
-  * [Standard](https://github.com/devrath/AndroidQuestionsAlchemy/wiki/Activities,-Tasks-&-Stacks-%E2%80%90-Introduction#launch-mode---standard)
+  * [_Standard_](https://github.com/devrath/AndroidQuestionsAlchemy/wiki/Activities,-Tasks-&-Stacks-%E2%80%90-Introduction#launch-mode---standard)
   * SingleTop
   * SingleTask
   * SingleInstance
 
 
 ## `Launch Mode - STANDARD`
+* Here, When we use this type of launch mode, a new `instance` of activity is created and stacked on top of another activity, if another activity already exists.
+* There can be the possibility of `multiple instances` of `activity` being in the `task/stack`. This is because each time a new `activity` is added a new `instance` of the activity is created.  
 
