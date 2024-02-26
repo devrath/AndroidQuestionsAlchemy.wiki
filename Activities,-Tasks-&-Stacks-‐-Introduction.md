@@ -1,1 +1,26 @@
-.
+# `What are Activities in Android`
+* An activity is one of the components in Android that is equivalent to a screen that the user views
+* We also call it a presentation layer.
+
+# `What is a Stack`
+* An Android application can have any number of activities.
+* We would have activities stacked one above the other.
+* Consider the scenario
+  * In the very beginning, We open activity `A`, Then we add `B`, and then `C`. So the resultant stack is `A->B->C`
+  * The `C` is on the top of the stack now.
+  * If we press the back button, `C` is popped from the stack and the result of the stack would be `A->B`
+
+# `What is a Task`
+* The stack that contains the group of activities that is arranged in a `LIFO` manner is called a task.
+
+# `Some Questions on Mind`
+* If I do not want to push the activities on the existing stack, Can I create a new stack?
+* Can I manipulate the activities that want to push onto to stack based on a preference?
+* If we have somewhere have the activity exists in the stack, Can I re-use it?
+
+# `Launch Modes`
+* We can manipulate the way the activities are organized in the stack using the launch modes.
+  * Standard
+  * SingleTop
+  * SingleTask
+  * SingleInstance
