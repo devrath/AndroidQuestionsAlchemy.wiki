@@ -47,3 +47,7 @@
 ## `Launch Mode - SINGLEINSTANCE`
 * If an activity is launched as `single instance`, It will be the only activity in that task.
 * Any activity opened by this will open in a separate task.
+#### `Example`
+* Let us assume there are 4 activities `A`,`B`,`C`,`D` out of which `B` will be the single-instance
+* A is added, Now it will be the only activity in the stack --> Now there is just one stack existing and this task is in foreground
+* B is added, This starts a new task with `B` in it. This puts the new task in the foreground and the previous task in the background.
