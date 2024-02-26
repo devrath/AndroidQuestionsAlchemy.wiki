@@ -1,0 +1,5 @@
+Jetpack Compose is a UI toolkit for building native Android applications, and it is a compile-time library. Jetpack Compose allows you to define the UI of your Android app using Kotlin programming language, and the UI elements are built during the compilation process. This is in contrast to traditional Android Views, which are instantiated at runtime.
+
+In Jetpack Compose, the UI components are defined in code, and the compiler generates the corresponding UI structure during the build process. This approach offers advantages like type-safety, better code readability, and improved tooling support. The resulting UI code is efficient and performs well at runtime.
+
+So, to clarify, Jetpack Compose is primarily a compile-time library that leverages Kotlin's language features to create a declarative UI syntax for Android applications.
