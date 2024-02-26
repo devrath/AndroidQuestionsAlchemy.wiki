@@ -20,7 +20,7 @@
 
 # `Launch Modes`
 * We can manipulate the way the activities are organized in the stack using the launch modes.
-  * Standard
+  * [Standard](https://github.com/devrath/AndroidQuestionsAlchemy/wiki/Activities,-Tasks-&-Stacks-%E2%80%90-Introduction#launch-mode---standard)
   * SingleTop
   * SingleTask
   * SingleInstance
