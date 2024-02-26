@@ -49,5 +49,14 @@
 * Any activity opened by this will open in a separate task.
 #### `Example`
 * Let us assume there are 4 activities `A`,`B`,`C`,`D` out of which `B` will be the single-instance
-* A is added, Now it will be the only activity in the stack --> Now there is just one stack existing and this task is in foreground
+* A is added, Now it will be the only activity in the stack --> Now there is just one stack existing and this task is in the foreground
 * B is added, This starts a new task with `B` in it. This puts the new task in the foreground and the previous task in the background.
+* C is added, This will bring the task that contains `A` in it to the foreground and add `C` to it.
+* D is added, This will add the `D` on top of `A` and `C`
+* The final result will be
+  * `A`->`C` -> `D`
+  * `B`
+* Notice the `Single Instance` ensures that only one instance of `B` exists on a task.
+
+
+
