@@ -24,3 +24,7 @@
   * SingleTop
   * SingleTask
   * SingleInstance
+
+
+## `Launch Mode - STANDARD`
+
