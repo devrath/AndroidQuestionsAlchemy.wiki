@@ -39,7 +39,7 @@
   * `D` is the top of the activity in the stack which has `SingleTop` as launch mode.
   * Now `D` is launched again the resultant order will be `A` -> `B` -> `C` -> `D` again with `onNewIntent` triggered on the `D` activity.
 
-
+## `Launch Mode - SINGLETASK`
 
 
 
