@@ -11,12 +11,12 @@ nameObject = "John"
 * Then the nameObject will point to a new location that the `John` object is pointing.
 
 ## `Why the strings are immutable`
-### `Helps to save a lot of memory space`
+### 1.`Helps to save a lot of memory space`
 ```java
 String nameObject = "Mahesh";
 String nameObject1 = "Mahesh";
 ```
 * Consider the sample snippet above, Here in above even if two objects are available, Both are pointing to the same address thus preserving space. What it does is, It will check if the string is available in the `string-pool` it will point to a new reference to that new value else create a new string reference.
 
-### `It is used for security`
-### `Thread saftey`
+### 2.`It is used for security`
+### 3.`Thread saftey`
